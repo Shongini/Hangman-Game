@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
+
 
 @import 'variables.css';
 @import 'reset.css';
@@ -42,3 +42,5 @@
     max-width: 500px;
     text-align: center;
 }
+
+body { background-image: url(../assets/background.svg); background-size: cover; background-attachment: fixed; }
